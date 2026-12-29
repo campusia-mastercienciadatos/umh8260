@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "umh8260: interactive labs for Numerical linear algebra for data science (UMH Master's Degree in Computational Statistics and Data Science for Decision Making)"
+version: "1.0.0"
+doi: "10.5281/zenodo.25769695"
+license: MIT
+url: "https://campusia-mastercienciadatos.github.io/umh8260/"
+repository-code: "https://github.com/campusia-mastercienciadatos/umh8260"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Caballero Toro"
+    given-names: "Rubén"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5327-705X"
+keywords:
+  - numerical linear algebra
+  - singular value decomposition
+  - principal component analysis
+  - matrix factorization
+  - least squares
+  - sparse matrices
+  - virtual laboratory
+  - adaptive learning
+  - AI tutor

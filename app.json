@@ -1,0 +1,105 @@
+{
+ "codigo": "8260",
+ "version": "1.0.0",
+ "asignatura": {
+  "es": "Álgebra lineal numérica para ciencia de datos",
+  "en": "Numerical linear algebra for data science",
+  "pt": "Álgebra linear numérica para ciência de dados"
+ },
+ "title": {
+  "es": "umh8260 · Álgebra lineal numérica para ciencia de datos",
+  "en": "umh8260 · Numerical linear algebra for data science",
+  "pt": "umh8260 · Álgebra linear numérica para ciência de dados"
+ },
+ "eyebrow": {
+  "es": "UMH 8260 · Máster Universitario en Estadística Computacional y Ciencia de Datos para la Toma de Decisiones",
+  "en": "UMH 8260 · Master's Degree in Computational Statistics and Data Science for Decision Making",
+  "pt": "UMH 8260 · Mestrado Universitário em Estatística Computacional e Ciência de Dados para a Tomada de Decisões"
+ },
+ "h1": {
+  "es": "Matrices grandes, <em>ideas que se ven</em>",
+  "en": "Large matrices, <em>ideas you can see</em>",
+  "pt": "Matrizes grandes, <em>ideias que se veem</em>"
+ },
+ "lede": {
+  "es": "Ocho laboratorios de álgebra lineal numérica: deforma un círculo, gira una nube de puntos, comprime una imagen, elimina con pocas cifras, ajusta sin perder precisión, mide lo frágil que es un sistema, ordena una matriz casi vacía y clasifica páginas web. Primero predices, luego lo compruebas y después practicas con retos corregidos por código. Funciona sin clave de IA.",
+  "en": "Eight numerical linear algebra labs: deform a circle, rotate a cloud of points, compress an image, eliminate with few digits, fit without losing accuracy, measure how fragile a system is, reorder an almost empty matrix and rank web pages. First you predict, then you check, and then you practise with challenges marked by code. Works without an AI key.",
+  "pt": "Oito laboratórios de álgebra linear numérica: deforme um círculo, rode uma nuvem de pontos, comprima uma imagem, elimine com poucos algarismos, ajuste sem perder precisão, meça a fragilidade de um sistema, ordene uma matriz quase vazia e classifique páginas web. Primeiro prevê, depois comprova e a seguir pratica com desafios corrigidos por código. Funciona sem chave de IA."
+ },
+ "que": {
+  "es": "Ocho laboratorios interactivos de apoyo a Álgebra lineal numérica para ciencia de datos (UMH 8260): valores singulares, factorizaciones y matrices grandes.",
+  "en": "Eight interactive labs supporting Numerical linear algebra for data science (UMH 8260): singular values, factorisations and large matrices.",
+  "pt": "Oito laboratórios interativos de apoio a Álgebra linear numérica para ciência de dados (UMH 8260): valores singulares, fatorizações e matrizes grandes."
+ },
+ "modelo": {
+  "es": "Los algoritmos se ejecutan de verdad en el navegador, con matrices pequeñas y datos simulados.",
+  "en": "The algorithms really run in the browser, on small matrices and simulated data.",
+  "pt": "Os algoritmos executam-se de verdade no navegador, com matrizes pequenas e dados simulados."
+ },
+ "tutor": "Une siempre el cálculo con su dibujo y pregunta qué pasaría con una matriz mil veces mayor.",
+ "desc": {
+  "es": "Valores singulares, componentes principales, LU, QR, condición, matrices dispersas y PageRank.",
+  "en": "Singular values, principal components, LU, QR, conditioning, sparse matrices and PageRank.",
+  "pt": "Valores singulares, componentes principais, LU, QR, condição, matrizes esparsas e PageRank."
+ },
+ "icono": "grid",
+ "autores": [
+  {
+   "nombre": "Fernando",
+   "apellidos": "Borrás Rocher",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-5519-4573"
+  },
+  {
+   "nombre": "Rubén",
+   "apellidos": "Caballero Toro",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-5327-705X"
+  }
+ ],
+ "guia": {
+  "ra_es": [
+   "Comprender la importancia del álgebra lineal en el ámbito de la ciencia de datos.",
+   "Conocer y ser capaz de manipular y operar con matrices a bloques y matrices de grandes dimensiones.",
+   "Ser capaz de utilizar software científico para resolver problemas básicos del álgebra lineal.",
+   "Comprender la importancia de la factorización y descomposición matricial para resolver problemas típicos de la ciencia de datos.",
+   "Saber factorizar matrices utilizando diferentes técnicas.",
+   "Ser capaz de resolver problemas de mínimos cuadrados.",
+   "Comprender la dificultad de resolver un sistema de forma analítica cuando el número de incógnitas y ecuaciones es elevado, así como entender la necesidad de métodos numéricos para este tipo de sistemas.",
+   "Comprender la utilidad de los conceptos de valores singulares en el ámbito de la ciencia de datos.",
+   "Entender el concepto de valores singulares y componentes principales, así como la manera de calcularlos y su interpretación geométrica.",
+   "Ser capaz de resolver problemas de diagonalización de matrices.",
+   "Ser capaz de resolver un problema utilizando la descomposición en valores singulares en un caso de uso utilizando datos reales o realistas.",
+   "Ser capaz de resolver un problema utilizando modelos matriciales en un caso de uso utilizando datos reales o realistas",
+   "Entender la utilidad de utilizar un lenguaje de programación para el tratamiento de grandes volúmenes de datos.",
+   "Desarrollar destreza en la utilización de un lenguaje para la resolución de problemas con un gran volumen de datos."
+  ],
+  "ra_en": [
+   "Understand the importance of linear algebra in the field of data science.",
+   "Know and be able to manipulate and operate with block matrices and large matrices.",
+   "Be able to use scientific software to solve basic linear algebra problems.",
+   "Understand the importance of factoring and matrix decomposition to solve typical data science problems.",
+   "Know how to factor matrices using different techniques.",
+   "Be able to solve least squares problems.",
+   "Understand the difficulty of solving a system analytically when the number of unknowns and equations is high, as well as understand the need for numerical methods for this type of system",
+   "Understand the usefulness of singular value concepts in the field of data science.",
+   "Understand the concept of singular values ¿¿and principal components, as well as how to calculate them and their geometric interpretation.",
+   "Be able to solve matrix diagonalization problems.",
+   "Be able to solve a problem using singular value decomposition in a use case using real or realistic data.",
+   "Be able to solve a problem using matrix models in a use case using real or realistic data.",
+   "Understand the usefulness of using a programming language for the treatment of large volumes of data.",
+   "Develop skills in the use of a language to solve problems with a large volume of data."
+  ],
+  "ud_es": [
+   "Descomposición de valores singulares",
+   "Factorización de matrices",
+   "Cálculo matricial avanzado"
+  ],
+  "ud_en": [
+   "Decomposition of singular values",
+   "Matrix factorization",
+   "Advanced matrix calculus"
+  ],
+  "val": "29/06/2026"
+ }
+}
